@@ -1,0 +1,6 @@
+{
+  "name": "KWAMUGANGA GLOBAL",
+  "description": "Worldwide multilingual healthcare platform connecting patients with verified providers, telemedicine, electronic health records, global insurance, and AI health guidance across all countries.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
